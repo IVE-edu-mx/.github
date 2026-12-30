@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="profile/IVE-GitHub-blanco.png"
+       alt="Logotipo IVE"
+       width="180">
+</p>
+
+<p align="center">
+  <strong>Formación académica | Investigación | Conservación</strong>
+</p>
+
 # **Instituto Veterinario y de Ecología (IVE)**
 ## *¿Quiénes somos?*
 
