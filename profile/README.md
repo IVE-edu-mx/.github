@@ -1,10 +1,4 @@
 <p align="center">
-  <img src="IVE-GitHub-blanco.png"
-       alt="Logotipo IVE"
-       width="500">
-</p>
-
-<p align="center">
   <strong>Formación académica | Investigación | Conservación</strong>
 </p>
 
