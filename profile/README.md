@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/IVE-GitHub-blanco.png"
+  <img src="IVE-GitHub-blanco.png"
        alt="Logotipo IVE"
        width="200">
 </p>
