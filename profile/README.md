@@ -1,7 +1,7 @@
 <p align="center">
   <img src="IVE-GitHub-blanco.png"
        alt="Logotipo IVE"
-       width="200">
+       width="500">
 </p>
 
 <p align="center">
