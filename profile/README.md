@@ -1,5 +1,7 @@
-<p align="center">
+<h1 align="center">
   <strong>Formación académica | Investigación | Conservación</strong>
+</h1>
+
 </p>
 
 # **Instituto Veterinario y de Ecología (IVE)**
