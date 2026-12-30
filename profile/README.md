@@ -1,11 +1,3 @@
-<h1 align="center">
-  <strong>Formación académica | Investigación | Conservación</strong>
-</h1>
-
-# *¿Quiénes somos?*
-
-El **IVE** es una unidad académica privada dedicada a la formación profesional continua y a la investigación interdisciplinaria y transdisciplinaria en ciencias biológicas, de la salud y del medio ambiente.
-
 ## 🎓 **Nuestro espacio académico en GitHub**
 
 Este espacio está destinado a la organización, desarrollo y difusión de recursos educativos para la formación de posgrado, promoviendo el aprendizaje colaborativo, el pensamiento crítico y la aplicación de herramientas científicas y tecnológicas.
