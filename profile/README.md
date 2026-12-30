@@ -1,11 +1,9 @@
 <h1 align="center">
   <strong>Formación académica | Investigación | Conservación</strong>
 </h1>
-
 <h1 align="center">
-  <strong>Instituto Veterinario y de Ecología (IVE)</strong>
+  <strong>Instituto Veterinario y de Ecología</strong>
 </h1>
-</p>
 
 ## *¿Quiénes somos?*
 
