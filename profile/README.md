@@ -2,12 +2,14 @@
   <strong>Formación académica | Investigación | Conservación</strong>
 </h1>
 
+<h1 align="center">
+  <strong>Instituto Veterinario y de Ecología (IVE)</strong>
+</h1>
 </p>
 
-# **Instituto Veterinario y de Ecología (IVE)**
 ## *¿Quiénes somos?*
 
-El Instituto Veterinario y de Ecología (IVE) es una unidad académica privada dedicada a la formación profesional continua y a la investigación interdisciplinaria y transdisciplinaria en ciencias biológicas, de la salud y del medio ambiente.
+El **IVE** es una unidad académica privada dedicada a la formación profesional continua y a la investigación interdisciplinaria y transdisciplinaria en ciencias biológicas, de la salud y del medio ambiente.
 
 ## 🎓 **Nuestro espacio académico en GitHub**
 
